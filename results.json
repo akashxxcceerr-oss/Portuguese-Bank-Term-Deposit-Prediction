@@ -1,0 +1,368 @@
+{
+  "n_rows_raw": 41188,
+  "n_rows_clean": 41176,
+  "dupes_dropped": 12,
+  "overall_rate": 0.11266271614532737,
+  "best_job": "student",
+  "best_job_rate": 31.43,
+  "worst_job": "blue-collar",
+  "worst_job_rate": 6.9,
+  "cellular_rate": 14.74,
+  "telephone_rate": 5.23,
+  "month_rates": {
+    "apr": 20.49,
+    "aug": 10.61,
+    "dec": 48.9,
+    "jul": 9.04,
+    "jun": 10.51,
+    "mar": 50.55,
+    "may": 6.44,
+    "nov": 10.15,
+    "oct": 43.93,
+    "sep": 44.91
+  },
+  "month_calls": {
+    "apr": 2631,
+    "aug": 6176,
+    "dec": 182,
+    "jul": 7169,
+    "jun": 5318,
+    "mar": 546,
+    "may": 13767,
+    "nov": 4100,
+    "oct": 717,
+    "sep": 570
+  },
+  "best_month": "mar",
+  "best_month_rate": 50.54945054945055,
+  "may_calls": 13767,
+  "may_rate": 6.435679523498221,
+  "rate_1call": 13.0373142792333,
+  "rate_4plus": 6.28103106394778,
+  "poutcome_success_rate": 65.11,
+  "poutcome_failure_rate": 14.23,
+  "student_rate": 31.43,
+  "retired_rate": 25.26,
+  "admin_calls": "10419",
+  "median_dur_yes": 449.0,
+  "median_dur_no": 164.0,
+  "macro_corr": {
+    "emp.var.rate": -0.298,
+    "cons.price.idx": -0.136,
+    "cons.conf.idx": 0.055,
+    "euribor3m": -0.308,
+    "nr.employed": -0.355
+  },
+  "unknown_default_pct": 20.88,
+  "train_n": 32940,
+  "test_n": 8236,
+  "test_pos_rate": 0.11267605633802817,
+  "scale_pos_weight": 7.876313662085691,
+  "imbalance": [
+    {
+      "strategy": "LR plain",
+      "roc_auc": 0.8004,
+      "pr_auc": 0.4541,
+      "precision@0.5": 0.65,
+      "recall@0.5": 0.2101,
+      "f1@0.5": 0.3176
+    },
+    {
+      "strategy": "LR class_weight=balanced",
+      "roc_auc": 0.8002,
+      "pr_auc": 0.4463,
+      "precision@0.5": 0.3591,
+      "recall@0.5": 0.6455,
+      "f1@0.5": 0.4615
+    },
+    {
+      "strategy": "LR + SMOTE (train only)",
+      "roc_auc": 0.7992,
+      "pr_auc": 0.4453,
+      "precision@0.5": 0.3477,
+      "recall@0.5": 0.6541,
+      "f1@0.5": 0.454
+    }
+  ],
+  "bench": [
+    {
+      "model": "Dummy (majority class)",
+      "roc_auc": 0.5,
+      "gini": 0.0,
+      "pr_auc": 0.1127,
+      "precision@0.5": 0.0,
+      "recall@0.5": 0.0,
+      "f1@0.5": 0.0,
+      "accuracy@0.5": 0.8873,
+      "fit_s": 0.1839
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.9403,
+      "gini": 0.8806,
+      "pr_auc": 0.5921,
+      "precision@0.5": 0.4491,
+      "recall@0.5": 0.9084,
+      "f1@0.5": 0.6011,
+      "accuracy@0.5": 0.8641,
+      "fit_s": 0.5988
+    },
+    {
+      "model": "Decision Tree",
+      "roc_auc": 0.9355,
+      "gini": 0.871,
+      "pr_auc": 0.6208,
+      "precision@0.5": 0.4062,
+      "recall@0.5": 0.9407,
+      "f1@0.5": 0.5674,
+      "accuracy@0.5": 0.8384,
+      "fit_s": 0.4852
+    },
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.9466,
+      "gini": 0.8931,
+      "pr_auc": 0.6516,
+      "precision@0.5": 0.5687,
+      "recall@0.5": 0.7134,
+      "f1@0.5": 0.6329,
+      "accuracy@0.5": 0.9068,
+      "fit_s": 4.9463
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.949,
+      "gini": 0.8981,
+      "pr_auc": 0.6496,
+      "precision@0.5": 0.5031,
+      "recall@0.5": 0.8825,
+      "f1@0.5": 0.6408,
+      "accuracy@0.5": 0.8885,
+      "fit_s": 4.1846
+    }
+  ],
+  "real": [
+    {
+      "model": "Dummy (majority class)",
+      "roc_auc": 0.5,
+      "gini": 0.0,
+      "pr_auc": 0.1127,
+      "precision@0.5": 0.0,
+      "recall@0.5": 0.0,
+      "f1@0.5": 0.0,
+      "accuracy@0.5": 0.8873,
+      "fit_s": 0.3556
+    },
+    {
+      "model": "Logistic Regression",
+      "roc_auc": 0.8002,
+      "gini": 0.6005,
+      "pr_auc": 0.4463,
+      "precision@0.5": 0.3591,
+      "recall@0.5": 0.6455,
+      "f1@0.5": 0.4615,
+      "accuracy@0.5": 0.8303,
+      "fit_s": 0.9528
+    },
+    {
+      "model": "Decision Tree",
+      "roc_auc": 0.7948,
+      "gini": 0.5896,
+      "pr_auc": 0.445,
+      "precision@0.5": 0.399,
+      "recall@0.5": 0.6239,
+      "f1@0.5": 0.4868,
+      "accuracy@0.5": 0.8517,
+      "fit_s": 0.5747
+    },
+    {
+      "model": "Random Forest",
+      "roc_auc": 0.7868,
+      "gini": 0.5737,
+      "pr_auc": 0.3926,
+      "precision@0.5": 0.4476,
+      "recall@0.5": 0.4698,
+      "f1@0.5": 0.4585,
+      "accuracy@0.5": 0.8749,
+      "fit_s": 4.708
+    },
+    {
+      "model": "XGBoost",
+      "roc_auc": 0.7963,
+      "gini": 0.5925,
+      "pr_auc": 0.4644,
+      "precision@0.5": 0.3777,
+      "recall@0.5": 0.6239,
+      "f1@0.5": 0.4705,
+      "accuracy@0.5": 0.8418,
+      "fit_s": 5.219
+    }
+  ],
+  "tuned": [
+    {
+      "model": "Random Forest (tuned)",
+      "roc_auc": 0.8131,
+      "gini": 0.6262,
+      "pr_auc": 0.4834,
+      "precision@0.5": 0.4029,
+      "recall@0.5": 0.639,
+      "f1@0.5": 0.4942
+    },
+    {
+      "model": "XGBoost (tuned)",
+      "roc_auc": 0.8151,
+      "gini": 0.6301,
+      "pr_auc": 0.4846,
+      "precision@0.5": 0.4591,
+      "recall@0.5": 0.611,
+      "f1@0.5": 0.5243
+    }
+  ],
+  "tuned_params": {
+    "rf": {
+      "n_estimators": 400,
+      "min_samples_split": 10,
+      "min_samples_leaf": 2,
+      "max_features": "sqrt",
+      "max_depth": 10,
+      "class_weight": "balanced"
+    },
+    "xgb": {
+      "subsample": 0.7,
+      "scale_pos_weight": 5.513419563459983,
+      "n_estimators": 200,
+      "min_child_weight": 3,
+      "max_depth": 6,
+      "learning_rate": 0.02,
+      "gamma": 0.5,
+      "colsample_bytree": 1.0
+    }
+  },
+  "bench_best": "XGBoost",
+  "bench_best_auc": 0.949,
+  "real_best": "Logistic Regression",
+  "real_best_auc": 0.8002,
+  "prod_model": "XGBoost (tuned)",
+  "prod_auc": 0.8150596358737708,
+  "prod_pr": 0.4846285248015726,
+  "prod_gini": 0.6301192717475417,
+  "t_star": 0.1,
+  "profit_all": 10440.0,
+  "profit_exp_best": 174538.953125,
+  "profit_real_best": 11010.0,
+  "n_contacted_best": 8179,
+  "capture_best": 100.0,
+  "precision_best": 0.11346130333781636,
+  "recall_best": 1.0,
+  "t_f1": 0.5498958826065063,
+  "cap10": 46.55172413793103,
+  "cap20": 67.02586206896551,
+  "cap30": 74.89224137931035,
+  "lift_d1": 4.658566221142163,
+  "deciles": [
+    {
+      "decile": 1,
+      "clients": 824,
+      "subscribers": 433,
+      "capture_%": 46.7,
+      "conv_rate_%": 52.55
+    },
+    {
+      "decile": 2,
+      "clients": 824,
+      "subscribers": 189,
+      "capture_%": 20.4,
+      "conv_rate_%": 22.94
+    },
+    {
+      "decile": 3,
+      "clients": 824,
+      "subscribers": 73,
+      "capture_%": 7.9,
+      "conv_rate_%": 8.86
+    },
+    {
+      "decile": 4,
+      "clients": 824,
+      "subscribers": 46,
+      "capture_%": 5.0,
+      "conv_rate_%": 5.58
+    },
+    {
+      "decile": 5,
+      "clients": 824,
+      "subscribers": 35,
+      "capture_%": 3.8,
+      "conv_rate_%": 4.25
+    },
+    {
+      "decile": 6,
+      "clients": 824,
+      "subscribers": 38,
+      "capture_%": 4.1,
+      "conv_rate_%": 4.61
+    },
+    {
+      "decile": 7,
+      "clients": 823,
+      "subscribers": 32,
+      "capture_%": 3.4,
+      "conv_rate_%": 3.89
+    },
+    {
+      "decile": 8,
+      "clients": 823,
+      "subscribers": 35,
+      "capture_%": 3.8,
+      "conv_rate_%": 4.25
+    },
+    {
+      "decile": 9,
+      "clients": 823,
+      "subscribers": 25,
+      "capture_%": 2.7,
+      "conv_rate_%": 3.04
+    },
+    {
+      "decile": 10,
+      "clients": 823,
+      "subscribers": 22,
+      "capture_%": 2.4,
+      "conv_rate_%": 2.67
+    }
+  ],
+  "top_features": {
+    "nr.employed": 0.0728,
+    "contact_cellular": 0.0151,
+    "euribor3m": 0.015,
+    "cons.conf.idx": 0.0104,
+    "emp.var.rate": 0.0075,
+    "cons.price.idx": 0.0066,
+    "month_oct": 0.0047,
+    "pdays": 0.0046,
+    "campaign": 0.0042,
+    "default_no": 0.002,
+    "poutcome_failure": 0.0012,
+    "day_of_week_mon": 0.0011
+  },
+  "lr_top_pos": {
+    "month_mar": 1.293,
+    "cons.price.idx": 1.131,
+    "month_aug": 0.463,
+    "euribor3m": 0.444,
+    "month_dec": 0.442,
+    "nr.employed": 0.385
+  },
+  "lr_top_neg": {
+    "emp.var.rate": -2.289,
+    "month_jun": -0.808,
+    "month_may": -0.635,
+    "month_nov": -0.576,
+    "poutcome_failure": -0.355,
+    "contact_telephone": -0.342
+  },
+  "assumptions": {
+    "cost_per_call_eur": 10.0,
+    "value_per_sub_eur": 100.0
+  }
+}
