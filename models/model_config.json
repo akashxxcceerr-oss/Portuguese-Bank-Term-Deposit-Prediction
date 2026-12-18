@@ -1,0 +1,131 @@
+{
+  "num_cols": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "never_contacted"
+  ],
+  "cat_cols": [
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "feature_columns": [
+    "age",
+    "campaign",
+    "pdays",
+    "previous",
+    "never_contacted",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "housing",
+    "loan",
+    "contact",
+    "month",
+    "day_of_week",
+    "poutcome"
+  ],
+  "num_mean": [
+    40.02380027200311,
+    2.4370749951428015,
+    0.22129395764523024,
+    0.17301340586749564,
+    0.9632067223625412
+  ],
+  "num_scale": [
+    10.420553329901304,
+    2.030531009634286,
+    1.349048998501498,
+    0.49495837099484796,
+    0.18825390396523414
+  ],
+  "cat_categories": {
+    "job": [
+      "admin.",
+      "blue-collar",
+      "entrepreneur",
+      "housemaid",
+      "management",
+      "retired",
+      "self-employed",
+      "services",
+      "student",
+      "technician",
+      "unemployed",
+      "unknown"
+    ],
+    "marital": [
+      "divorced",
+      "married",
+      "single",
+      "unknown"
+    ],
+    "education": [
+      "basic.4y",
+      "basic.6y",
+      "basic.9y",
+      "high.school",
+      "illiterate",
+      "professional.course",
+      "university.degree",
+      "unknown"
+    ],
+    "default": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "housing": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "loan": [
+      "no",
+      "unknown",
+      "yes"
+    ],
+    "contact": [
+      "cellular",
+      "telephone"
+    ],
+    "month": [
+      "apr",
+      "aug",
+      "dec",
+      "jul",
+      "jun",
+      "mar",
+      "may",
+      "nov",
+      "oct",
+      "sep"
+    ],
+    "day_of_week": [
+      "fri",
+      "mon",
+      "thu",
+      "tue",
+      "wed"
+    ],
+    "poutcome": [
+      "failure",
+      "nonexistent",
+      "success"
+    ]
+  },
+  "platt_coef": 1.0393589486034567,
+  "platt_intercept": -1.6618629289228426,
+  "model_name": "Calibrated XGBoost (Native JSON, Duration Excluded)",
+  "default_threshold": 0.35
+}
