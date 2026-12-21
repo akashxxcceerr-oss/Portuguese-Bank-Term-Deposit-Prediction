@@ -23,60 +23,6 @@ CONFIG_FILE = BASE_DIR / "models" / "model_config.json"
 
 
 # --------------------------------------------------
-# UI/UX STYLING
-# --------------------------------------------------
-st.markdown(
-    """
-    <style>
-    .block-container {
-        padding-top: 1.5rem;
-        padding-bottom: 2.5rem;
-        max-width: 1120px;
-    }
-    .hero-banner {
-        background: linear-gradient(135deg, #0F2942 0%, #1E4E79 60%, #0D9488 100%);
-        padding: 1.5rem 2rem;
-        border-radius: 14px;
-        color: #FFFFFF;
-        margin-bottom: 1.5rem;
-        box-shadow: 0 6px 20px rgba(15, 41, 66, 0.15);
-    }
-    .hero-badge {
-        display: inline-block;
-        background: rgba(255, 255, 255, 0.16);
-        border: 1px solid rgba(255, 255, 255, 0.28);
-        padding: 0.2rem 0.65rem;
-        border-radius: 999px;
-        font-size: 0.78rem;
-        font-weight: 600;
-        margin-bottom: 0.55rem;
-        color: #F8FAFC;
-    }
-    .hero-banner h1 {
-        margin: 0;
-        font-size: 1.85rem;
-        font-weight: 700;
-        color: #FFFFFF;
-    }
-    .hero-banner p {
-        margin: 0.35rem 0 0 0;
-        font-size: 0.95rem;
-        color: #E2E8F0;
-    }
-    div[data-testid="stMetric"] {
-        background-color: rgba(248, 250, 252, 0.06);
-        border: 1px solid rgba(148, 163, 184, 0.28);
-        border-left: 4px solid #0D9488;
-        padding: 0.9rem 1.1rem;
-        border-radius: 10px;
-    }
-    </style>
-    """,
-    unsafe_allow_html=True,
-)
-
-
-# --------------------------------------------------
 # MODEL LOADER & PRE-CALL SCORING (NO JOBLIB)
 # --------------------------------------------------
 @st.cache_resource
